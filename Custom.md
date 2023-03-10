@@ -1,1 +1,0 @@
-You customize the base blood output for every tier/mob model multiplier/Catalyst
